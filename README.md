@@ -22,11 +22,11 @@ Checklist com menu de múltiplas opções onde o usuário compõe uma checklist 
 removê-las, mostrá-las e marcá-las como concluídas. 
 
 Opções do Menu:
-1 - Adicionar Tarefa - Adiciona uma tarefa à checklist.
-2 - Remover Tarefa - Remove uma tarefa da checklist.
-3 - Mostrar Tarefa(s) - Exibe a checklist.
-4 - Marcar como concluída - Escolha uma tarefa e marque-a como concluída.
-5 - Fechar programa - Encerra a execução do programa.
+- 1. Adicionar Tarefa - Adiciona uma tarefa à checklist.
+- 2. Remover Tarefa - Remove uma tarefa da checklist.
+- 3. Mostrar Tarefa(s) - Exibe a checklist.
+- 4. Marcar como concluída - Escolha uma tarefa e marque-a como concluída.
+- 5. Fechar programa - Encerra a execução do programa.
 
 Assim como o outro programa, este não tem tratamento de erros, qualquer valor considerado inadequado para o programa
 gerará um erro.
