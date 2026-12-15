@@ -7,6 +7,12 @@ Possui dois programas:
 Recebe o saldo e os gastos do mês do usuário e imprime o saldo restante
 ao final do mês junto com o saldo inicial (ou salário) e todos os gastos que o usuário inseriu.
 
+- Passos -
+- 1. Inserir o salário do usuário
+- 2. Inserir o número de categorias de gastos para somar
+- 3. Inserir o nome e valor de cada gasto
+- 4. Programa exibe o resultado
+
 O progama não tem tratamento de erros, então ao inserir qualquer valor considerado inadequado para o programa,
 um erro será exibido.
 
@@ -21,3 +27,6 @@ Opções do Menu:
 3 - Mostrar Tarefa(s) - Exibe a checklist.
 4 - Marcar como concluída - Escolha uma tarefa e marque-a como concluída.
 5 - Fechar programa - Encerra a execução do programa.
+
+Assim como o outro programa, este não tem tratamento de erros, qualquer valor considerado inadequado para o programa
+gerará um erro.
