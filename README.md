@@ -29,4 +29,4 @@ Opções do Menu:
 - 5. Fechar programa - Encerra a execução do programa.
 
 Assim como o outro programa, não possui tratamento de erros portanto qualquer valor considerado inadequado para o programa
-gerará um erro.
+resultará em um erro.
