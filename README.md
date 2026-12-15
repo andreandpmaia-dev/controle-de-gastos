@@ -7,7 +7,7 @@ Possui dois programas:
 Recebe o saldo e os gastos do mês do usuário e imprime o saldo restante
 ao final do mês junto com o saldo inicial (ou salário) e todos os gastos que o usuário inseriu.
 
-- Passos -
+Passos
 - 1. Inserir o salário do usuário
 - 2. Inserir o número de categorias de gastos para somar
 - 3. Inserir o nome e valor de cada gasto
